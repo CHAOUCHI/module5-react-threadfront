@@ -1,0 +1,173 @@
+/* Conteneur principal */
+.settings-page {
+    min-height: 100vh;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 90px;
+    padding-bottom: 120px;
+}
+
+/* Header fixe en haut */
+.settings-title {
+    position: fixed;
+    top: 0;
+
+    width: 100%;
+    padding: 20px 0 20px 12px;
+    font-size: 28px;
+    color: #ffffff;
+    margin: 20px 0 0 20px;
+    font-weight: 700;
+    border-left: 4px solid #ffffff;
+    background-color: #1a1a1a;
+    z-index: 999;
+    box-sizing: border-box;
+}
+
+
+
+/* Sections */
+.settings-section {
+    width: calc(100% - 40px);
+    max-width: 450px;
+    margin: 0 auto 20px auto;
+    padding: 16px;
+    background-color: #2a2a2a;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-sizing: border-box;
+}
+
+.settings-section h2 {
+    font-size: 16px;
+    color: #ffffff;
+    margin: 0 0 12px 0;
+    font-weight: 600;
+}
+
+.settings-section p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* Boutons */
+.settings-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+.settings-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.settings-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.settings-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.settings-btn--secondary {
+    background-color: #444444;
+    color: #ffffff;
+}
+
+.settings-btn--secondary:hover:not(:disabled) {
+    background-color: #555555;
+}
+
+.settings-btn--danger {
+    background-color: #ff4444;
+    color: #ffffff;
+}
+
+.settings-btn--danger:hover:not(:disabled) {
+    background-color: #cc0000;
+}
+
+/* Texte d'aide */
+.settings-hint {
+    font-size: 12px;
+    color: #888888;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* Zone danger */
+.settings-danger {
+    border-color: rgba(255, 68, 68, 0.3) !important;
+    background-color: rgba(255, 68, 68, 0.05);
+}
+
+.settings-warning {
+    color: #ff8888;
+    font-weight: 600;
+    padding: 12px;
+    background-color: rgba(255, 68, 68, 0.1);
+    border-radius: 6px;
+    margin: 0 0 16px 0;
+}
+
+/* Erreur */
+.settings-error {
+    width: calc(100% - 40px);
+    max-width: 450px;
+    margin: 0 auto 20px auto;
+    padding: 12px;
+    background-color: #ff4444;
+    color: #ffffff;
+    border-radius: 4px;
+}
+
+/* Bottom Nav (si utilisé) */
+.bottom-nav {
+    position: fixed;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;
+}
+
+.nav-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.nav-btn:active {
+    transform: scale(0.95);
+}
+

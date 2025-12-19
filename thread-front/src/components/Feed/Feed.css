@@ -1,0 +1,153 @@
+/* src/components/Feed/Feed.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.feed-page {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  overflow-x: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-title {
+  font-size: 28px;
+  color: #ffffff;
+  margin: 20px 0 0 20px;
+  padding: 24px 20px 20px 20px;
+  font-weight: 700;
+  border-left: 4px solid #ffffff;
+  align-self: flex-start;
+  box-sizing: border-box;
+}
+
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 20px 120px 20px;
+  width: calc(100% - 40px);
+  max-width: 450px;
+  flex: 1;
+  margin: 20px auto 0 auto;
+  box-sizing: border-box;
+}
+
+.feed-error {
+  background-color: #ff5555;
+  color: #ffffff;
+  padding: 12px;
+  border-radius: 4px;
+  margin: 0 20px 20px 20px;
+}
+
+.no-posts {
+  text-align: center;
+  color: #999;
+  margin-top: 40px;
+}
+
+
+.post-item {
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  padding: 16px;
+  word-break: break-word;
+}
+
+
+.addPost {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  position: fixed;
+  bottom: 30px;
+  left: 40px;
+  z-index: 100;
+  width: 100%;
+}
+
+
+.addPost-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+
+
+.connectProfile-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  flex-shrink: 0;
+  z-index: 100;
+}
+
+
+
+.addPost-btn:hover,
+.connectProfile-btn:hover {
+  transform: scale(1.1);
+}
+
+.addPost-btn:active,
+.connectProfile-btn:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 768px) {
+  .feed-page {
+    padding: 12px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .posts-list {
+    gap: 12px;
+  }
+
+  .post-item {
+    padding: 12px;
+  }
+
+  .addPost {
+    gap: 60px;
+  }
+}
